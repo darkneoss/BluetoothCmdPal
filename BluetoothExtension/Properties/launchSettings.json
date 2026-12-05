@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "BluetoothExtension (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "BluetoothExtension (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
+
